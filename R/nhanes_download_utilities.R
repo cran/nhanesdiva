@@ -26,7 +26,7 @@ download_nhanes_file <- function(yr, file_code, dest) {
     utils::download.file(url, dest, mode = "wb")
     TRUE
   }, warning = function(w) {
-    warning("No files found.", call. = FALSE)
+   warning("No files found.", call. = FALSE)
     FALSE
   }, error = function(e) {
     warning("No files found.", call. = FALSE)

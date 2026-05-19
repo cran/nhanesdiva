@@ -136,9 +136,11 @@ get_nhanes_data <- function(years, datasets, components, base_dir = NULL) {
           success <- download_nhanes_file(yr, file_code, dest)
 
           if (success) {
-            return(dest)}
+            results[[length(results) + 1]] <- dest
           }
         }
       }
     }
   }
+  results
+}

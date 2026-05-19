@@ -1,8 +1,9 @@
-42fd86c44b35b7d5a6e9211edc77762f *DESCRIPTION
+4ce694af2bd2f9739f5ccf8c54d5eb0e *DESCRIPTION
 ead10a67e09567e32bf90fe31d588fe6 *LICENSE
 ac42bbe4fdf654f7d569d1559aa94bfa *NAMESPACE
-5206519c0fd897e64bd38c3914c3b0f3 *R/get_nhanes_data.R
-d13f9b671d0b01f45644590c62805999 *R/nhanes_download_utilities.R
+8326795f877ef3f3461e78bffad25378 *NEWS.md
+cd099c89340627392d1fc452d66631fc *R/get_nhanes_data.R
+227a6d89c8773cab9e13bd974433431f *R/nhanes_download_utilities.R
 fe2c922efcbc0c453ae3a9a1e9e21b40 *R/nhanes_map_load.R
 a7dee958cd0e59abac1c2079ce317d37 *R/nhanes_resolve_dataset_ids.R
 e7e8cf1c94358fc111f6debce550fc01 *R/nhanes_resolve_files.R
