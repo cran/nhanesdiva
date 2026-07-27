@@ -1,7 +1,7 @@
-4ce694af2bd2f9739f5ccf8c54d5eb0e *DESCRIPTION
+55a599cf1a7171e220b926f45b6313cd *DESCRIPTION
 ead10a67e09567e32bf90fe31d588fe6 *LICENSE
 ac42bbe4fdf654f7d569d1559aa94bfa *NAMESPACE
-8326795f877ef3f3461e78bffad25378 *NEWS.md
+1271928783cc941a2176253fb70286dc *NEWS.md
 cd099c89340627392d1fc452d66631fc *R/get_nhanes_data.R
 227a6d89c8773cab9e13bd974433431f *R/nhanes_download_utilities.R
 fe2c922efcbc0c453ae3a9a1e9e21b40 *R/nhanes_map_load.R
@@ -11,7 +11,8 @@ bb3c3cf2bb376844132ab79583235e57 *R/nhanes_resolve_files_from_query.R
 838441b99f5dcb4f9dfba29b49e019fa *R/nhanesdiva_PACKAGE.R
 c62f3ee2eb50f8f0f8fc580252a1c7e7 *R/preview_nhanes_downloads.R
 911bd27cabc8a97e0667368c4f39c718 *R/search_nhanes.R
-72701fa46bd14c81cd60730f5788583e *inst/extdata/nhanes_map.rds
+1968869259279049b2a26ad439b9d77b *README.md
+4a9850b922f60f56b665e6861d467a2a *inst/extdata/nhanes_map.rds
 68eb4ff88c556271401c0cee63455b1b *man/get_nhanes_data.Rd
 61b561c5d3540dc2a00fa6398fe887b1 *man/nhanesdiva-package.Rd
 e8ba6f2990f4d013110b751ff425a59e *man/preview_nhanes_downloads.Rd
